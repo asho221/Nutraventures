@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Request a Quote — Nutra Ventures</title>
+<meta name="description" content="Tell us the format, volume and claims for your nutraceutical product and we'll come back with a route, an MOQ and a timeline.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='9' y='3' width='14' height='26' rx='7' fill='%2313241C'/%3E%3Cpath d='M9 16h14v6a7 7 0 0 1-7 7 7 7 0 0 1-7-7z' fill='%23C98A1E'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap nav">
+    <a class="brand" href="index.html" aria-label="Nutra Ventures home">
+      <svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect class="cap2" x="9" y="3" width="14" height="26" rx="7"/><path class="cap" d="M9 16h14v6a7 7 0 0 1-7 7 7 7 0 0 1-7-7z"/></svg>
+      <span class="bt">Nutra Ventures<small>Contract Manufacturing</small></span>
+    </a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="capabilities.html">Capabilities</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="certifications.html">Certifications</a></li>
+      <li><a href="about.html">About</a></li>
+      <li class="nav-cta"><a class="btn btn-primary" href="contact.html" aria-current="page">Request a quote <span class="arr">→</span></a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+
+<section class="page-head">
+  <div class="wrap">
+    <p class="eyebrow">Contact</p>
+    <h1>Request a quote.</h1>
+    <p class="lead">Tell us the format, the volume and the claims. We'll come back with a route, an MOQ and a timeline — usually within one business day.</p>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="wrap">
+    <div class="grid grid-2" style="gap:clamp(2rem,6vw,4.5rem); align-items:start">
+
+      <!-- Form -->
+      <div class="reveal">
+        <form id="enquiry-form" class="form" novalidate>
+          <!-- Web3Forms config: replace the value below with your own access key (see README) -->
+          <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY">
+          <input type="hidden" name="subject" value="New enquiry — Nutra Ventures website">
+          <input type="hidden" name="from_name" value="Nutra Ventures website">
+          <!-- honeypot (leave empty) -->
+          <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true">
+
+          <div class="row2">
+            <div class="field"><label for="name">Your name</label><input id="name" name="name" type="text" required autocomplete="name"></div>
+            <div class="field"><label for="company">Company / brand</label><input id="company" name="company" type="text" autocomplete="organization"></div>
+          </div>
+          <div class="row2">
+            <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" required autocomplete="email"></div>
+            <div class="field"><label for="phone">Phone (optional)</label><input id="phone" name="phone" type="tel" autocomplete="tel"></div>
+          </div>
+          <div class="row2">
+            <div class="field">
+              <label for="market">Target market</label>
+              <select id="market" name="market">
+                <option value="">Select…</option>
+                <option>India</option><option>United States</option><option>Canada</option>
+                <option>United Kingdom</option><option>European Union</option>
+                <option>GCC / Middle East</option><option>Southeast Asia</option>
+                <option>Australia / New Zealand</option><option>Other</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="format">Dosage format</label>
+              <select id="format" name="format">
+                <option value="">Select…</option>
+                <option>Capsules</option><option>Tablets</option><option>Softgels</option>
+                <option>Gummies</option><option>Powders &amp; blends</option><option>Sachets &amp; sticks</option>
+                <option>Not sure yet</option>
+              </select>
+            </div>
+          </div>
+          <div class="row2">
+            <div class="field">
+              <label for="category">Product category</label>
+              <select id="category" name="category">
+                <option value="">Select…</option>
+                <option>Herbal &amp; Ayurvedic</option><option>Vitamins &amp; minerals</option>
+                <option>Women's health</option><option>Gut health &amp; probiotics</option>
+                <option>Sports nutrition</option><option>Immunity &amp; daily wellness</option>
+                <option>Longevity &amp; healthy ageing</option><option>Beauty from within</option>
+                <option>Cognition &amp; focus</option><option>Other</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="volume">Estimated volume</label>
+              <select id="volume" name="volume">
+                <option value="">Select…</option>
+                <option>Under 5,000 units</option><option>5,000 – 25,000 units</option>
+                <option>25,000 – 100,000 units</option><option>100,000+ units</option>
+                <option>Not sure yet</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="message">What are you looking to make?</label>
+            <textarea id="message" name="message" placeholder="A line on the product, any claims you want to make, and where you're at — formula in hand or starting from scratch." required></textarea>
+          </div>
+          <div>
+            <button type="submit" class="btn btn-primary">Send enquiry <span class="arr">→</span></button>
+            <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+          </div>
+          <p class="form-note">We use your details only to respond to this enquiry.</p>
+        </form>
+      </div>
+
+      <!-- Direct contact -->
+      <div class="reveal">
+        <p class="eyebrow">Reach us directly</p>
+        <ul class="contact-list">
+          <li><span class="k">Email</span><a href="mailto:[[hello@nutraventures.com]]">[[hello@nutraventures.com]]</a></li>
+          <li><span class="k">Phone</span><a href="tel:[[+910000000000]]">[[+91 00000 00000]]</a></li>
+          <li><span class="k">WhatsApp</span><a href="https://wa.me/[[910000000000]]">[[+91 00000 00000]]</a></li>
+          <li><span class="k">Based in</span><span style="font-weight:600">[[City, India]]</span></li>
+        </ul>
+        <div style="margin-top:2rem">
+          <p class="eyebrow">Helps us quote faster</p>
+          <ul class="spec" style="border-top:1px solid var(--line)">
+            <li><span class="k">Format</span><span class="v">Capsule, gummy, powder…</span></li>
+            <li><span class="k">Volume</span><span class="v">Your expected first run</span></li>
+            <li><span class="k">Claims</span><span class="v">What the label needs to say</span></li>
+            <li><span class="k">Market</span><span class="v">Where it will sell</span></li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <span class="foot-brand"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect class="cap2" x="9" y="3" width="14" height="26" rx="7"/><path class="cap" d="M9 16h14v6a7 7 0 0 1-7 7 7 7 0 0 1-7-7z"/></svg>Nutra Ventures</span>
+        <p class="foot-blurb">Contract &amp; white-label nutraceutical manufacturing, made in India to global standards.</p>
+      </div>
+      <div><h4>Explore</h4><ul><li><a href="capabilities.html">Capabilities</a></li><li><a href="products.html">Products</a></li><li><a href="certifications.html">Certifications</a></li><li><a href="about.html">About</a></li></ul></div>
+      <div><h4>Get started</h4><ul><li><a href="contact.html">Request a quote</a></li><li><a href="mailto:[[hello@nutraventures.com]]">Email us</a></li><li><a href="contact.html">Markets served</a></li></ul></div>
+      <div><h4>Contact</h4><ul><li><a href="mailto:[[hello@nutraventures.com]]">[[hello@nutraventures.com]]</a></li><li><a href="tel:[[+910000000000]]">[[+91 00000 00000]]</a></li><li>[[City, India]]</li></ul></div>
+    </div>
+    <div class="foot-bottom"><span>© <span id="year">2026</span> Nutra Ventures. All rights reserved.</span><span>WHO-GMP · FSSAI · USFDA REGISTERED</span></div>
+  </div>
+</footer>
+
+</body>
+</html>
